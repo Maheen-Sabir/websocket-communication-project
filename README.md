@@ -7,7 +7,7 @@ A minimal **WebSocket** (`ws://`) and **Secure WebSocket** (`wss://`) server and
 - The WebSocket upgrade handshake (`HTTP/1.1 101 Switching Protocols`)
 - Full-duplex communication: server echoes client messages **and** pushes periodic `heartbeat` messages every 5 seconds without being asked
 - Client-side round-trip time (RTT) measurement in milliseconds for every echoed message
-- Wrapping WebSocket traffic in TLS (`wss://`, **TLS 1.2 minimum**) using the self-signed certificate (`cert.pem` and `key.pem`) from Project 1
+- Wrapping WebSocket traffic in TLS (`wss://`, **TLS 1.2 minimum**) using the self-signed certificate (`cert.pem` and `key.pem`) from https-communication-project
 - Comparing plaintext `ws://` traffic against encrypted `wss://` traffic in **Wireshark**
 
 ## Project Structure
