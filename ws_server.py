@@ -2,7 +2,7 @@
 Project 2 - WebSocket server (ws:// or wss://)
 
 Run without TLS:   python ws_server.py
-Run with TLS:      python ws_server.py --tls     (needs cert.pem and key.pem from Project 1)
+Run with TLS:      python ws_server.py --tls     (needs cert.pem and key.pem from https-communication-project)
 
 What it does:
   1. Echoes back every message the client sends (client -> server -> client)
