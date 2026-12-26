@@ -1,0 +1,8 @@
+*.pem
+!cert.pem
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
