@@ -2,7 +2,7 @@
 Project 2 - WebSocket client
 
 Run without TLS:   python ws_client.py
-Run with TLS:      python ws_client.py --tls     (needs cert.pem from Project 1)
+Run with TLS:      python ws_client.py --tls     (needs cert.pem from Project https-communication-project)
 
 Type a message and press Enter. Type 'quit' to exit.
 For every echo, the client prints the round-trip time (RTT) in milliseconds.
