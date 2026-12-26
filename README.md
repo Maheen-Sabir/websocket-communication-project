@@ -27,3 +27,11 @@ python ws_client.py --tls
 - Server response status code:
 - What is visible in the ws:// capture vs the wss:// capture:
 - Typical RTT on localhost:
+
+
+## ws-communication v/s wss-communication
+# ws-communication
+<img width="1920" height="1080" alt="Screenshot 2026-12-26 110814" src="https://github.com/user-attachments/assets/5e3ea3be-dbcc-4303-ab60-4ac41a0b51ff" />
+
+ # wss-communication
+ <img width="1920" height="1080" alt="Screenshot 2026-12-26 124141" src="https://github.com/user-attachments/assets/85e4db4d-dad8-4d95-ba2e-79bb65cbbd5d" />
